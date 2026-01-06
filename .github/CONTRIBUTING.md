@@ -1,14 +1,14 @@
-# Contributing to @ariaskit/astro-i18n
+# Contributing to @ariaskit/astro-collections
 
-Thank you for your interest in contributing to @ariaskit/astro-i18n! We welcome contributions from the community.
+Thank you for your interest in contributing to @ariaskit/astro-collections! We welcome contributions from the community.
 
 ## Getting Started
 
 1. Fork the repository
 2. Clone your fork:
    ```bash
-   git clone https://github.com/your-username/astro-i18n.git
-   cd astro-i18n
+   git clone https://github.com/JorgeRosbel/astro-collections.git
+   cd astro-collections
    ```
 3. Install dependencies:
    ```bash
@@ -31,9 +31,9 @@ Thank you for your interest in contributing to @ariaskit/astro-i18n! We welcome 
 
 4. Test your changes locally by linking the package:
    ```bash
-   pnpm link
+   pnpm link --global
    # In your test project:
-   pnpm link @ariaskit/astro-i18n
+   pnpm link --global @ariaskit/astro-collections
    ```
 
 ## Coding Guidelines
@@ -43,6 +43,7 @@ Thank you for your interest in contributing to @ariaskit/astro-i18n! We welcome 
 - Add TypeScript types for all new functionality
 - Keep functions focused and single-purpose
 - Comment complex logic when necessary
+- Ensure compatibility with Astro's content collections API
 
 ## Submitting Changes
 
@@ -50,7 +51,7 @@ Thank you for your interest in contributing to @ariaskit/astro-i18n! We welcome 
    ```bash
    git commit -m "feat: add new feature"
    # or
-   git commit -m "fix: resolve issue with translation interpolation"
+   git commit -m "fix: resolve pagination issue"
    ```
 
 2. Push to your fork:
@@ -80,6 +81,7 @@ When reporting bugs, please include:
 - Steps to reproduce
 - Expected vs actual behavior
 - Your environment (Node.js version, Astro version, etc.)
+- Sample code or collection configuration if relevant
 
 ## Questions?
 
